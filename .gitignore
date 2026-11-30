@@ -20,6 +20,7 @@ __pycache__/
 data/raw/*.csv
 data/processed/*.csv
 models_artifacts/*.joblib
+screenshots/
 
 # OS & IDE
 .DS_Store
