@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & secrets
+.env
+*.local.env
+
+# Local database & generated artifacts
+*.db
+*.sqlite
+*.sqlite3
+data/raw/*.csv
+data/processed/*.csv
+models_artifacts/*.joblib
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
