@@ -136,11 +136,17 @@ def render_forecast_lab_page(df: pd.DataFrame, dataset_name: str) -> None:
                         key="fl_prob_donut",
                     )
                 with d_col:
-                    prob_rows = [
-                        {"Level": k, "Probability (%)": round(v * 100.0, 1)}
-                        for k, v in result["probabilities"].items()
-                    ]
-                    st.dataframe(pd.DataFrame(prob_rows), use_container_width=True, hide_index=True)
+                    prob_html = ""
+                    for lbl in ("Low", "Moderate", "High", "Severe"):
+                        pct = round(result["probabilities"].get(lbl, 0.0) * 100.0, 1)
+                        dot_color = CONGESTION_COLORS[lbl]
+                        prob_html += (
+                            f'<div style="display:flex;justify-content:space-between;align-items:center;'
+                            f'padding:6px 10px;border-bottom:1px solid #F1F5F9;font-size:0.86rem;">'
+                            f'<span><span class="legend-dot" style="background:{dot_color};"></span>{lbl}</span>'
+                            f'<b>{pct:.1f}%</b></div>'
+                        )
+                    st.markdown(prob_html, unsafe_allow_html=True)
 
     with tab_scen:
         with st.container(border=True):

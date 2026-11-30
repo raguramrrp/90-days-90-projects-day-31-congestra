@@ -32,11 +32,6 @@ Commuters and local mobility planners need an intuitive way to inspect road-leve
 | :---: | :---: |
 | ![Forecast Lab](screenshots/03_forecast_lab.png) | ![Trend Analysis](screenshots/04_trend_analysis.png) |
 
-To regenerate screenshots on Windows using Microsoft Edge:
-```powershell
-powershell -ExecutionPolicy Bypass -File ".\scripts\capture_screenshots.ps1"
-```
-
 ## Architecture Overview
 
 ```
