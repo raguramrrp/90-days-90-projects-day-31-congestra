@@ -22,6 +22,16 @@ Commuters and local mobility planners need an intuitive way to inspect road-leve
 3. **Forecast Lab & What-If Scenario Simulator**: Predicts `Low`, `Moderate`, `High`, or `Severe` congestion probabilities from corridor, hour, day of week, traffic volume, speed, and rainfall, plus a non-destructive simulator for testing `-20%` to `+30%` traffic surges, rain, and weekday/weekend shifts.
 4. **Trend Analysis**: Hourly congestion curves, 7×24 Mon–Sun congestion heatmap, and Weekday vs. Weekend comparison.
 
+## Screenshots
+
+| Overview | Traffic Map |
+| :---: | :---: |
+| ![Overview](screenshots/01_overview.png) | ![Traffic Map](screenshots/02_traffic_map.png) |
+
+| Forecast Lab | Trend Analysis |
+| :---: | :---: |
+| ![Forecast Lab](screenshots/03_forecast_lab.png) | ![Trend Analysis](screenshots/04_trend_analysis.png) |
+
 ## Architecture Overview
 
 ```
