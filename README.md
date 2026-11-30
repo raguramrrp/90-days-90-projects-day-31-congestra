@@ -26,11 +26,15 @@ Commuters and local mobility planners need an intuitive way to inspect road-leve
 
 | Overview | Traffic Map |
 | :---: | :---: |
-| ![Overview](screenshots/01_overview.png) | ![Traffic Map](screenshots/02_traffic_map.png) |
+| ![Overview](<img width="1024" height="649" alt="01_overview" src="https://github.com/user-attachments/assets/9e71345b-3c23-47fb-8d96-d09e7cd74ae5" />
+) | ![Traffic Map](<img width="1024" height="576" alt="02_traffic_map" src="https://github.com/user-attachments/assets/3edaec8a-9392-4c51-bfb8-0b0e788ce5f8" />
+) |
 
 | Forecast Lab | Trend Analysis |
 | :---: | :---: |
-| ![Forecast Lab](screenshots/03_forecast_lab.png) | ![Trend Analysis](screenshots/04_trend_analysis.png) |
+| ![Forecast Lab](<img width="1906" height="1053" alt="03_forecast_lab" src="https://github.com/user-attachments/assets/0fcad132-909d-4efb-9cc9-5d85aee3c222" />
+) | ![Trend Analysis](<img width="1024" height="649" alt="04_trend_analysis" src="https://github.com/user-attachments/assets/0781dc6d-0ffb-4aa9-ade2-2e1f12311327" />
+) |
 
 ## Architecture Overview
 
